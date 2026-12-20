@@ -1,0 +1,37 @@
+# 대치동학습관리센터 (대치동 대피소) 공식 정적 웹페이지 — robots.txt
+# 배포 도메인: https://danhei7560-gif.github.io/daechi-shelter
+#
+# 모든 주요 검색엔진과 AI 검색·학습 크롤러에 공개 페이지 전체를 허용합니다.
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: *
+Allow: /
+
+# 사이트맵 경로
+Sitemap: https://danhei7560-gif.github.io/daechi-shelter/sitemap.xml
