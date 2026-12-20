@@ -122,9 +122,26 @@
 ### Q. 에듀캐슬학원과 무엇이 다른가요?
 에듀캐슬학원은 같은 건물 5층의 입시·수업 기관이고, 대치동학습관리센터는 1층의 학습관리센터입니다. 에듀캐슬학원(약점 보완·수능 고득점), 대치동학습관리센터(생활 루틴화·입시 전략), 에듀캐슬 마음연구소(심리·동기)가 서로 연결되어 있습니다.
 
+## 학습관리 칼럼
+
+### 제1편 — 대치동 학습관리센터·독학관리학원, '관리 시간'보다 '어디서 멈추는지'부터 확인해야 하는 이유
+https://danhei7560-gif.github.io/daechi-shelter/columns/01-study-management-guide.html
+- 학습관리센터를 고를 때는 관리 시간·좌석 수보다 '멈춤 지점 구분' 능력을 먼저 봅니다.
+- 공부가 멈추는 원인: ① 기초 부족 ② 공부법 불일치 ③ 생활 리듬 붕괴 ④ 불안·멘탈.
+- 스터디카페·독서실은 공간과 시간을, 학습관리센터는 공부 방법과 실행 과정을 제공합니다.
+- 상담 전 체크리스트 8가지와 대치동학습관리센터의 4단계 학습관리를 정리했습니다.
+
+### 제2편 — 대치동 N수생·ADHD 성향 학생 학습관리 안내: 생활 리듬·실행력·멘탈을 함께 잡는 대치동 대피소
+https://danhei7560-gif.github.io/daechi-shelter/columns/02-nsu-adhd-mental-facts.html
+- N수 집중관리, ADHD 성향 맞춤 학습관리(시작·집중 유지·마무리 구분), 입시 컨설팅(수시·정시).
+- 같은 건물 5층 에듀캐슬학원(입시·수업), 지하 에듀캐슬 마음연구소(심리·동기) 연계. 수업은 별도 선택.
+- 주소·운영시간·전화·상담 방법을 표와 Q&A로 정리한 팩트 시트입니다.
+
 ## 주요 링크
 
 - 공식 웹페이지(이 사이트): https://danhei7560-gif.github.io/daechi-shelter/
+- 학습관리 칼럼 1편: https://danhei7560-gif.github.io/daechi-shelter/columns/01-study-management-guide.html
+- 학습관리 칼럼 2편: https://danhei7560-gif.github.io/daechi-shelter/columns/02-nsu-adhd-mental-facts.html
 - 20분 무료 학습 멈춤 진단 신청: https://forms.gle/vxCqnsozN5wwFAoRA
 - 노션 공식 소개 페이지: https://maple-shamrock-193.notion.site/N-43a637608d2a8135814ef6c07d353ef9
 - 네이버 블로그(대치동 학습관리 대피소): https://blog.naver.com/safeharbor5
