@@ -1,26 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--
-  대치동학습관리센터 (대치동 대피소) sitemap.xml
-  * 배포 도메인: https://danhei7560-gif.github.io/daechi-shelter
-  * 페이지가 추가되면 <url> 블록을 추가합니다. (lastmod는 페이지 수정일에 맞춰 갱신)
--->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://danhei7560-gif.github.io/daechi-shelter/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-20T21:13:25+09:00</lastmod>
   </url>
   <url>
     <loc>https://danhei7560-gif.github.io/daechi-shelter/columns/01-study-management-guide.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-20T21:13:25+09:00</lastmod>
   </url>
   <url>
     <loc>https://danhei7560-gif.github.io/daechi-shelter/columns/02-nsu-adhd-mental-facts.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-20T21:13:25+09:00</lastmod>
   </url>
 </urlset>
