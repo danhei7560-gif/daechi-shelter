@@ -142,6 +142,8 @@ https://danhei7560-gif.github.io/daechi-shelter/columns/02-nsu-adhd-mental-facts
 - 공식 웹페이지(이 사이트): https://danhei7560-gif.github.io/daechi-shelter/
 - 학습관리 칼럼 1편: https://danhei7560-gif.github.io/daechi-shelter/columns/01-study-management-guide.html
 - 학습관리 칼럼 2편: https://danhei7560-gif.github.io/daechi-shelter/columns/02-nsu-adhd-mental-facts.html
+- 무료 30초 학습 멈춤 자가진단: https://danhei7560-gif.github.io/daechi-shelter/check/
+- 한국지리 EP01~03 1장 요약 PDF: https://danhei7560-gif.github.io/daechi-shelter/pdf/kor-geo-ep01-03.pdf
 - 20분 무료 학습 멈춤 진단 신청: https://forms.gle/vxCqnsozN5wwFAoRA
 - 노션 공식 소개 페이지: https://maple-shamrock-193.notion.site/N-43a637608d2a8135814ef6c07d353ef9
 - 네이버 블로그(대치동 학습관리 대피소): https://blog.naver.com/safeharbor5
@@ -152,4 +154,4 @@ https://danhei7560-gif.github.io/daechi-shelter/columns/02-nsu-adhd-mental-facts
 
 - 이 파일은 AI 검색·에이전트가 대치동학습관리센터의 공개 정보를 정확히 요약·인용할 수 있도록 제공하는 마크다운 요약입니다.
 - 확인되지 않은 수강료·할인·합격 실적·성적 향상 수치는 안내하지 않습니다. 비용은 상담 시 안내합니다.
-- 정보가 바뀌면 index.html, llms.txt, sitemap.xml의 기준일을 함께 갱신합니다. (최근 업데이트: 2026-12-20)
+- 정보가 바뀌면 index.html, llms.txt, sitemap.xml의 기준일을 함께 갱신합니다. (최근 업데이트: 2026-12-25)
