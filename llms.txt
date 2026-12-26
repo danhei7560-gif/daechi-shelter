@@ -144,14 +144,21 @@ https://danhei7560-gif.github.io/daechi-shelter/columns/02-nsu-adhd-mental-facts
 - 학습관리 칼럼 2편: https://danhei7560-gif.github.io/daechi-shelter/columns/02-nsu-adhd-mental-facts.html
 - 무료 30초 학습 멈춤 자가진단: https://danhei7560-gif.github.io/daechi-shelter/check/
 - 한국지리 EP01~03 1장 요약 PDF: https://danhei7560-gif.github.io/daechi-shelter/pdf/kor-geo-ep01-03.pdf
-- 20분 무료 학습 멈춤 진단 신청: https://forms.gle/vxCqnsozN5wwFAoRA
+- 20분 학습 멈춤 진단 상담 신청: https://forms.gle/vxCqnsozN5wwFAoRA
 - 노션 공식 소개 페이지: https://maple-shamrock-193.notion.site/N-43a637608d2a8135814ef6c07d353ef9
 - 네이버 블로그(대치동 학습관리 대피소): https://blog.naver.com/safeharbor5
 - 티스토리 블로그: https://daechishelter.tistory.com/
 - 네이버 플레이스: https://m.place.naver.com/place/2090295467
 
+## 시기별 상담 트랙 (2026-12-26 기준)
+
+- 정시 원서 3장, 내기 전에 20분 점검 — 2027학년도 정시모집 원서접수 1월 4일(월)~7일(목), 대학별 3일 이상. 일부 대학(서울대·연세대·고려대 등)은 1월 6일(수) 마감. 원서 3장 지원 조합·모집요강 20분 점검 상담.
+- 겨울방학 학습 멈춤 진단 — 예비 고1·중등·고등. 계획 실행·집중·오답·시험 운영 중 멈춘 지점을 20분 진단 상담으로 확인.
+- 재도전(N수) 설계 상담 — N수 결심 가정. 지난 한 해의 공부 패턴·생활 리듬 점검과 1년 계획 설계.
+- 신청 폼의 ‘시기별 상담 주제’ 문항에서 위 상담 중 하나를 고르고, ‘어디서 보셨나요?’ 문항으로 유입 경로를 적습니다.
+
 ## 안내
 
 - 이 파일은 AI 검색·에이전트가 대치동학습관리센터의 공개 정보를 정확히 요약·인용할 수 있도록 제공하는 마크다운 요약입니다.
 - 확인되지 않은 수강료·할인·합격 실적·성적 향상 수치는 안내하지 않습니다. 비용은 상담 시 안내합니다.
-- 정보가 바뀌면 index.html, llms.txt, sitemap.xml의 기준일을 함께 갱신합니다. (최근 업데이트: 2026-12-25)
+- 정보가 바뀌면 index.html, llms.txt, sitemap.xml의 기준일을 함께 갱신합니다. (최근 업데이트: 2026-12-26)

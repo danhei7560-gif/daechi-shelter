@@ -159,6 +159,18 @@
   .tips li::before{content:counter(tip);position:absolute;left:13px;top:13px;display:grid;place-items:center;width:23px;height:23px;border-radius:50%;background:var(--brand);color:#fff;font-size:.76rem;font-weight:800}
   .tips li strong{color:var(--brand-dark)}
 
+  /* 시기별 상담 트랙 */
+  .track-box{margin:0 0 22px}
+  .track-list{display:grid;gap:9px}
+  .track-item{display:flex;flex-direction:column;gap:4px;background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:13px 16px;text-decoration:none;color:var(--ink);transition:border-color .15s ease,background .15s ease}
+  .track-item:hover{border-color:var(--brand);background:var(--brand-soft)}
+  .track-item.is-recommended{border-color:var(--brand);background:var(--brand-soft);box-shadow:inset 0 0 0 1px var(--brand)}
+  .track-kicker{font-size:.74rem;font-weight:800;letter-spacing:.04em;color:var(--brand)}
+  .track-item strong{font-size:.98rem;letter-spacing:-.01em;line-height:1.4}
+  .track-sub{font-size:.82rem;color:var(--muted);line-height:1.5}
+  .track-item.is-recommended .track-kicker::after{content:" · 추천"}
+  .track-note{margin:10px 0 0;font-size:.78rem;color:var(--muted)}
+
   .cta-box{background:linear-gradient(180deg,#eef3ef 0%,#e4ede8 100%);border:1px solid #d3e0d8;border-radius:18px;padding:18px 16px 16px}
   .btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:56px;border-radius:999px;padding:14px 18px;font-size:1rem;font-weight:800;line-height:1.3;text-align:center;letter-spacing:-.01em}
   .btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(47,93,80,.26)}
@@ -270,8 +282,30 @@
     <h3 class="tips-title">이번 주 실천 팁 3줄</h3>
     <ol class="tips" id="result-tips"></ol>
 
+    <div class="track-box" aria-labelledby="track-title">
+      <h3 class="tips-title" id="track-title">지금 시기, 어떤 상담이 필요하세요?</h3>
+      <div class="track-list">
+        <a class="track-item" id="track-exam" href="https://forms.gle/vxCqnsozN5wwFAoRA" target="_blank" rel="noopener noreferrer" data-cta="form" data-track="정시 원서 3장, 내기 전에 20분 점검">
+          <span class="track-kicker">정시 · 1월 4일(월)~7일(목) 접수</span>
+          <strong>정시 원서 3장, 내기 전에 20분 점검</strong>
+          <span class="track-sub">원서 3장을 내기 전에 지원 대학 조합·모집요강을 20분 점검</span>
+        </a>
+        <a class="track-item" id="track-vac" href="https://forms.gle/vxCqnsozN5wwFAoRA" target="_blank" rel="noopener noreferrer" data-cta="form" data-track="겨울방학 학습 멈춤 진단">
+          <span class="track-kicker">겨울방학 · 예비 고1·중등·고등</span>
+          <strong>겨울방학 학습 멈춤 진단</strong>
+          <span class="track-sub">어디에서 멈췄는지 20분 진단 상담으로 먼저 확인</span>
+        </a>
+        <a class="track-item" id="track-nsu" href="https://forms.gle/vxCqnsozN5wwFAoRA" target="_blank" rel="noopener noreferrer" data-cta="form" data-track="재도전(N수) 설계 상담">
+          <span class="track-kicker">재도전 · N수</span>
+          <strong>재도전(N수) 설계 상담</strong>
+          <span class="track-sub">지난 한 해의 공부 패턴을 점검하고 1년 계획의 뼈대 세우기</span>
+        </a>
+      </div>
+      <p class="track-note">‘상담 신청’을 누르면 신청 폼의 ‘시기별 상담 주제’에서 같은 상담을 고를 수 있어요.</p>
+    </div>
+
     <div class="cta-box">
-      <a class="btn btn-primary" id="cta-form" href="https://forms.gle/vxCqnsozN5wwFAoRA" target="_blank" rel="noopener noreferrer" data-cta="form">20분 무료 학습 멈춤 진단 신청하기</a>
+      <a class="btn btn-primary" id="cta-form" href="https://forms.gle/vxCqnsozN5wwFAoRA" target="_blank" rel="noopener noreferrer" data-cta="form">20분 학습 멈춤 진단 상담 신청하기</a>
       <div class="cta-sub">
         <a class="btn btn-outline" id="cta-tel" href="tel:050713425160" data-cta="phone">전화 문의 0507-1342-5160</a>
         <a class="btn btn-outline" id="cta-pdf" href="../pdf/kor-geo-ep01-03.pdf" target="_blank" rel="noopener" data-cta="pdf">한국지리 1장 요약 PDF 받기</a>
@@ -280,7 +314,7 @@
     </div>
 
     <button type="button" class="restart" id="restart-btn">처음부터 다시 진단하기</button>
-    <p class="disclaimer">이 자가진단은 안내용 체크리스트예요. 정확한 원인과 우선순위는 20분 무료 학습 멈춤 진단에서 함께 확인합니다.</p>
+    <p class="disclaimer">이 자가진단은 안내용 체크리스트예요. 정확한 원인과 우선순위는 20분 학습 멈춤 진단 상담에서 함께 확인합니다.</p>
   </section>
 
 </main>
@@ -300,6 +334,31 @@
   var state = { grade:null, concern:null, block:null };
   var step = 1;
   var started = false;
+
+  /* 유입 경로(UTM) 보존 (2026-12-26): 랜딩 URL의 utm_*를 저장해 내부 링크로 이어 줌 */
+  var UTM_KEYS = ['utm_source','utm_medium','utm_campaign'];
+  var utm = {};
+  try {
+    var uq = new URLSearchParams(window.location.search);
+    UTM_KEYS.forEach(function(k){ if (uq.get(k)) utm[k] = uq.get(k); });
+    if (Object.keys(utm).length) {
+      sessionStorage.setItem('daechi_utm', JSON.stringify(utm));
+    } else {
+      utm = JSON.parse(sessionStorage.getItem('daechi_utm') || '{}') || {};
+    }
+  } catch (e) { utm = {}; }
+  if (Object.keys(utm).length) {
+    Array.prototype.forEach.call(document.querySelectorAll('a[href]'), function(a){
+      var href = a.getAttribute('href') || '';
+      if (/^(tel:|mailto:|javascript:|#)/i.test(href)) return;
+      if (/^(?:https?:)?\/\//i.test(href) && href.indexOf(window.location.origin) !== 0) return;
+      try {
+        var u = new URL(href, window.location.href);
+        UTM_KEYS.forEach(function(k){ if (utm[k] && !u.searchParams.get(k)) u.searchParams.set(k, utm[k]); });
+        a.setAttribute('href', u.pathname + (u.search || '') + (u.hash || ''));
+      } catch (e) {}
+    });
+  }
 
   var LABEL = {
     grade: { '중학생':'중학생', '고등학생':'고등학생', 'N수생':'N수생' },
@@ -465,6 +524,17 @@
       li.textContent = txt;
       tips.appendChild(li);
     });
+
+    var trackIds = ['track-exam','track-vac','track-nsu'];
+    trackIds.forEach(function(id){
+      var el = document.getElementById(id);
+      if (el) el.classList.remove('is-recommended');
+    });
+    var recId = state.grade === 'N수생' ? 'track-nsu' : (state.grade === '중학생' ? 'track-vac' : '');
+    if (recId) {
+      var recEl = document.getElementById(recId);
+      if (recEl) recEl.classList.add('is-recommended');
+    }
 
     quizView.hidden = true;
     resultView.hidden = false;
